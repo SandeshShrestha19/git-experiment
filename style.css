@@ -1,0 +1,25 @@
+body{
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: 100vh;
+}
+button{
+  padding: 14px 10px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(to bottom right, green, rgb(79, 77, 77));
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 20px;
+  color: white;
+  font-weight: 600;
+}
+button:hover{
+  background: linear-gradient(to bottom right, rgb(16, 16, 112), rgb(130, 85, 85));
+}
+button:active{
+  background: red;
+}
