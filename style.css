@@ -23,3 +23,13 @@ button:hover{
 button:active{
   background: red;
 }
+#inputText{
+  height: 38px;
+  padding: 10px;
+  width: 400px;
+  border-radius: 7px;
+  border: none;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+  font-size: 30px;
+  margin-bottom: 16px;
+}

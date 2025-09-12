@@ -1,3 +1,4 @@
 function showAlert(){
-  window.alert("Alert!");
+  let input = document.getElementById("inputText").value;
+  window.alert("Your name is " + input);
 }
